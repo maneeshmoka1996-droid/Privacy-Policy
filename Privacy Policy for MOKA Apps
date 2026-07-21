@@ -1,83 +1,202 @@
-# Privacy Policy for Maneesh Moka Apps
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Maneesh Moka Apps</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+            max-width: 900px;
+            margin: auto;
+            padding: 40px 20px;
+            background: #f5f5f5;
+            color: #333;
+        }
 
-**Effective Date:** July 22, 2026
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
 
-This Privacy Policy applies to all Android applications published by **Maneesh Moka** on Google Play unless a specific application states otherwise.
+        h1 {
+            color: #1a73e8;
+            text-align: center;
+        }
 
-We value your privacy and are committed to protecting your information. This Privacy Policy explains what information our apps may collect, how it is used, and your choices regarding that information.
+        h2 {
+            color: #444;
+            margin-top: 30px;
+        }
 
-## Information We Collect
+        p, li {
+            font-size: 16px;
+        }
 
-Our apps do not require you to create an account or provide personal information to use them.
+        ul {
+            padding-left: 20px;
+        }
 
-Some information may be collected automatically by third-party services used within our apps, including:
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666;
+            font-size: 14px;
+        }
 
-* Device information (such as device model and operating system)
-* App usage statistics
-* Crash reports and diagnostic information
-* Advertising identifiers (where permitted by your device settings)
+        a {
+            color: #1a73e8;
+            text-decoration: none;
+        }
 
-This information is used only to improve app performance, stability, and user experience.
+        a:hover {
+            text-decoration: underline;
+        }
 
-## Advertising
+        strong {
+            color: #222;
+        }
+    </style>
+</head>
+<body>
 
-Our apps may display advertisements using **Google AdMob**.
+<div class="container">
 
-Google AdMob may collect and process certain information, including advertising identifiers, to provide personalized or non-personalized advertisements in accordance with applicable laws and your device settings.
+<h1>Privacy Policy</h1>
 
-For more information, please review Google's Privacy Policy:
+<p><strong>Effective Date:</strong> July 22, 2026</p>
 
+<p>
+This Privacy Policy applies to all Android applications published by
+<strong>Maneesh Moka</strong> on Google Play unless a specific application states otherwise.
+</p>
+
+<p>
+We value your privacy and are committed to protecting your information.
+This Privacy Policy explains what information our apps may collect,
+how it is used, and your choices regarding that information.
+</p>
+
+<h2>Information We Collect</h2>
+
+<p>Our apps do not require you to create an account or provide personal information.</p>
+
+<p>Some information may be collected automatically by third-party services, including:</p>
+
+<ul>
+    <li>Device information (device model and operating system)</li>
+    <li>App usage statistics</li>
+    <li>Crash reports and diagnostic information</li>
+    <li>Advertising identifiers (where permitted by your device settings)</li>
+</ul>
+
+<p>
+This information is used only to improve app performance, stability,
+and user experience.
+</p>
+
+<h2>Advertising</h2>
+
+<p>
+Our apps may display advertisements using <strong>Google AdMob</strong>.
+Google AdMob may collect and process certain information, including advertising identifiers,
+to provide personalized or non-personalized advertisements in accordance with applicable laws
+and your device settings.
+</p>
+
+<p>
+Learn more about Google's privacy practices:
+<br><br>
+<a href="https://policies.google.com/privacy" target="_blank">
 https://policies.google.com/privacy
+</a>
+</p>
 
-## Google Play Services
+<h2>Google Play Services</h2>
 
-Our apps may use Google Play Services to provide core functionality, improve reliability, and support app performance.
+<p>
+Our apps may use Google Play Services to provide core functionality,
+improve reliability, and support app performance.
+</p>
 
-## Analytics and Crash Reporting
+<h2>Analytics and Crash Reporting</h2>
 
-Some of our apps may use analytics or crash reporting services provided by Google or other trusted providers to help us understand app performance and resolve technical issues.
-
+<p>
+Some of our apps may use analytics or crash reporting services provided by Google
+or other trusted providers to help us understand app performance and resolve technical issues.
 The information collected is generally anonymous and is used only to improve our apps.
+</p>
 
-## Children's Privacy
+<h2>Children's Privacy</h2>
 
+<p>
 Our apps are intended for a general audience.
+We do not knowingly collect personal information from children.
+If you believe that a child has provided personal information through one of our apps,
+please contact us so that appropriate action can be taken.
+</p>
 
-We do not knowingly collect personal information from children. If you believe that a child has provided personal information through one of our apps, please contact us so that appropriate action can be taken.
+<h2>Data Security</h2>
 
-## Data Security
+<p>
+We take reasonable measures to protect information processed by our apps.
+However, no method of electronic storage or transmission over the Internet is completely secure,
+and we cannot guarantee absolute security.
+</p>
 
-We take reasonable measures to protect information processed by our apps. However, no method of electronic storage or internet transmission is completely secure, and we cannot guarantee absolute security.
+<h2>Third-Party Services</h2>
 
-## Third-Party Services
+<p>Our apps may use one or more of the following services:</p>
 
-Our apps may use one or more of the following services:
+<ul>
+    <li>Google AdMob</li>
+    <li>Google Play Services</li>
+    <li>Google Firebase (if applicable)</li>
+    <li>Google Play Games Services (if applicable)</li>
+</ul>
 
-* Google AdMob
-* Google Play Services
-* Google Firebase (if applicable)
-* Google Play Games Services (if applicable)
-
+<p>
 These third-party services have their own privacy policies and data handling practices.
+</p>
 
-## Your Choices
+<h2>Your Choices</h2>
 
-You can:
+<ul>
+    <li>Reset or limit your Advertising ID through your Android device settings.</li>
+    <li>Manage app permissions through your device settings.</li>
+    <li>Control ad personalization through your Google account settings where available.</li>
+</ul>
 
-* Reset or limit your advertising ID through your Android device settings.
-* Manage app permissions through your device settings.
-* Control ad personalization through your Google account settings where available.
+<h2>Changes to This Privacy Policy</h2>
 
-## Changes to This Privacy Policy
+<p>
+We may update this Privacy Policy from time to time.
+Any changes will be reflected by updating the Effective Date shown at the top of this page.
+Continued use of our apps after changes become effective constitutes acceptance
+of the updated Privacy Policy.
+</p>
 
-We may update this Privacy Policy from time to time. Any changes will be reflected by updating the Effective Date shown at the top of this page.
+<h2>Contact Us</h2>
 
-Continued use of our apps after changes become effective constitutes acceptance of the updated Privacy Policy.
+<p>
+<strong>Developer:</strong> Maneesh Moka
+</p>
 
-## Contact Us
+<p>
+<strong>Email:</strong>
+<a href="mailto:maneeshmoka1996@gmail.com">
+maneeshmoka1996@gmail.com
+</a>
+</p>
 
-If you have any questions or concerns regarding this Privacy Policy, please contact:
+<div class="footer">
+    © 2026 Maneesh Moka. All Rights Reserved.
+</div>
 
-**Developer:** Maneesh Moka
+</div>
 
-**Email:** [maneeshmoka1996@gmail.com](mailto:maneeshmoka1996@gmail.com)
+</body>
+</html>
